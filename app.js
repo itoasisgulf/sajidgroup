@@ -180,7 +180,7 @@ document.documentElement.classList.add('js');
   }
 
   // Quote and booking forms: send the details to WhatsApp or email (no server needed)
-  const PH = '971528264786', MAIL = 'sajiid.group@gmail.com';
+  const PH = '971528264786', MAIL = 'info@sajidgroup.com';
   const ar = document.documentElement.lang === 'ar';
   const sel = (f, n) => { const e = f.elements[n]; return e && e.selectedOptions && e.selectedOptions[0] ? e.selectedOptions[0].text : (e ? e.value : ''); };
   const wire = (f, isBook) => {

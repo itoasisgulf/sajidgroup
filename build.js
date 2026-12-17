@@ -7,7 +7,7 @@ const SITE = 'https://sajidgroup.com';
 
 const C = {
   phones: ['+971 52 826 4786', '+971 52 734 1966'],
-  email: 'sajiid.group@gmail.com',
+  email: 'info@sajidgroup.com',
   instagram: 'https://www.instagram.com/sajiid.group/',
   // Head office (Google Maps listing "Sajid Group", plus code 7842+F9 Dubai)
   office: {
